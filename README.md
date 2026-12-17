@@ -87,7 +87,8 @@ Model yang dilatih khusus pada satu bahasa dapat menyaingi model multibahasa yan
 
 **Notebook yang dicoba:** notebook finetune_smsa.ipynb, pada repositori IndoNLP/indonlu. di Google Colab.
 
-*<img width="1773" height="641" alt="Screenshot 2026-12-17 140337" src="https://github.com/user-attachments/assets/36c175c9-f7a9-4d04-9392-c79104023754" /><img width="909" height="646" alt="Screenshot 2026-12-17 140351" src="https://github.com/user-attachments/assets/b5c5353d-715f-4c62-b40a-5812b1aa37ee" />*
+*<img width="1773" height="641" alt="Screenshot 2026-12-17 140337" src="https://github.com/user-attachments/assets/36c175c9-f7a9-4d04-9392-c79104023754" />*
+*<img width="909" height="646" alt="Screenshot 2026-12-17 140351" src="https://github.com/user-attachments/assets/b5c5353d-715f-4c62-b40a-5812b1aa37ee" />*
 
 Contoh jika error :
 > Muncul `ModuleNotFoundError: No module named 'utils'`. Saya menambahkan sel `!git clone https://github.com/IndoNLP/indonlu.git` dan
